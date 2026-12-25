@@ -46,12 +46,12 @@ After intentionally changing vendor files, regenerate their separate inventory w
 
 ## GitHub Pages
 
-Target repository: [NEXORAID-ID/hypehostx](https://github.com/NEXORAID-ID/hypehostx).
+Target repository: [NEXORAID-ID/hypehostx](https://github.com/jxxzy/hypehostx).
 
 1. Extract the ZIP into the repository root; keep `.nojekyll`.
 2. Review and commit the files to `main`.
 3. Settings → Pages → Deploy from a branch → `main` → `/(root)`.
-4. Verify `https://nexoraid-id.github.io/hypehostx/`, Indonesian pages, local assets and optional cache after deployment.
+4. Verify `https://jxxzy.github.io/hypehostx/`, Indonesian pages, local assets and optional cache after deployment.
 
 The included Actions workflow validates the site; Pages remains branch-based. No remote push or live deployment was performed. This workspace was not a Git checkout. See [release readiness](docs/RELEASE_READINESS.md) before describing this as an operational HEN host.
 

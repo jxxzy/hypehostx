@@ -1,15 +1,15 @@
 {
-  "revision": "52f9113c9841efdd",
+  "revision": "c564c2722b3ab091",
   "assets": [
     {
       "path": "404.html",
-      "sha256": "13a2fc910bd24b258846aa2ebcc46b2cb666846942d22f20e69a52fa8542d502",
-      "size": 2470
+      "sha256": "dce051732943b90f56c1aad6d50cd97373afba5b3a7fb854df5e9b3815dceb52",
+      "size": 2458
     },
     {
       "path": "about/index.html",
-      "sha256": "7bea99a9ac8df80f9fac3b0c91c406d6df043b25ec9d12f23fe2c9cfe0c83339",
-      "size": 2755
+      "sha256": "a1fac6019f296693c2e43f0206d482668a99cfcc9d6a3843620d0594163906aa",
+      "size": 2737
     },
     {
       "path": "assets/app.js",
@@ -18,13 +18,13 @@
     },
     {
       "path": "assets/brand.svg",
-      "sha256": "0d0907aaa4a23404486c6ffff152e4620c85afb4cfb57ca2683826744906e60d",
-      "size": 309
+      "sha256": "7bde7c128ba5191bc87312f9d196dd2a794840ae728ec2dc8a1f180f3e966178",
+      "size": 310
     },
     {
       "path": "assets/cyber.css",
-      "sha256": "f6bda6fce6017bbf52f2926b92742e0703bb614af4b877732b217458fbb9053d",
-      "size": 7261
+      "sha256": "a5cb6cbe6e489e5d1ba504e6d596b1628428d11a8f39c6634495e231959df5d9",
+      "size": 7343
     },
     {
       "path": "assets/data.js",
@@ -33,8 +33,8 @@
     },
     {
       "path": "assets/modules.js",
-      "sha256": "eeba21d03f05ce8fceab8319b74a37038f5c628c7be635837b553cece7cb14ad",
-      "size": 4163
+      "sha256": "b836886210bcfe53b4d7819373fb84876492424709e5bc2f712e319918ee689e",
+      "size": 4217
     },
     {
       "path": "assets/og.png",
@@ -73,18 +73,18 @@
     },
     {
       "path": "assets/style.css",
-      "sha256": "cbbb25c711e8f0f18872cf7bd9c6fba615ec49e8918d03af0c8149e6e58ea2ea",
-      "size": 12417
+      "sha256": "40058a59bd76d7706ca4134a41ee935b10a8145e559f516205a757f4860fcb8b",
+      "size": 12423
     },
     {
       "path": "cache/index.html",
-      "sha256": "23af103cb82f2653ef150ccfd9abd0ad48671a5e38aaa067c852edd2bf9a6b0b",
-      "size": 3372
+      "sha256": "509c3c20dc1b685b142ba80b758efeb6e11c6b5825128ff67a12f082d300efc2",
+      "size": 3354
     },
     {
       "path": "catalog/index.html",
-      "sha256": "c4c84327a09e7d304b70af4a1141edcdae1058bcfb04dc3e92656fe1d5a537d9",
-      "size": 4874
+      "sha256": "6a9732b005fc881f422fbc1a7dc7541fce1e623739d95d81c9e50b1668510bda",
+      "size": 4868
     },
     {
       "path": "compatibility/firmware.json",
@@ -93,163 +93,163 @@
     },
     {
       "path": "compatibility/index.html",
-      "sha256": "dfc61fcfcc5d8ba5f14297905c7055955b81047358832e42ed2bad7430375c74",
-      "size": 37581
+      "sha256": "97bc77305ec524551470c9fd3c4910637e0a09f293c7f7def7c192ae6470bb4f",
+      "size": 37575
     },
     {
       "path": "credits/index.html",
-      "sha256": "01f6ab76a23c96b98473f985480893da64ccc290ca2ef0fd12148200741a14e2",
-      "size": 3926
+      "sha256": "6aa7fc2e80a44bf54de77a3052241beffd6dbb4f6915108e9e44d5683006aa9c",
+      "size": 3920
     },
     {
       "path": "diagnostics/index.html",
-      "sha256": "f636e1cbcdcf0846b053d311e1d5b08998f96d38cdfedfd614f281751f147137",
-      "size": 3057
+      "sha256": "d7dd2601904e22b15710b76adb0db6232fe3628554a1d136d34a186775b578ae",
+      "size": 3051
     },
     {
       "path": "help/index.html",
-      "sha256": "aec9919a89bfcaddf79ef0d620ea7e800be24371898f4c7038aba3879c7091b6",
-      "size": 3126
+      "sha256": "ffeb5d569bb847306b2c58f76e88db2e0fd48a8c75550544c5d0420b1eb5e7f5",
+      "size": 3120
     },
     {
       "path": "id/404.html",
-      "sha256": "d1295006a6dbf8aa0904fa8a4d4a39a622c23947e80f9d59f4094a010e70a6e6",
-      "size": 2433
+      "sha256": "f777fbf943d60e8df19668655518166f65bdd6ea170d4b461162c9a05f56e8b5",
+      "size": 2422
     },
     {
       "path": "id/about/index.html",
-      "sha256": "002bc51c8fe60b53ffd13e6cd06c587224c8190ce3e9feba52fb539b551eb46d",
-      "size": 2898
+      "sha256": "7d152bee74a01a8470d90409b2cb375dfc284376a86a4c493da6b8b67e9be7e0",
+      "size": 2880
     },
     {
       "path": "id/cache/index.html",
-      "sha256": "ac6ad61cf41326be2d0222c680b1bfe89de51bd68ac6e82fee0cf600e951f4e0",
-      "size": 3497
+      "sha256": "c3f9f7b1354b51290de798425be6c8a8151c6d85ff74424be573aae8121388a9",
+      "size": 3479
     },
     {
       "path": "id/catalog/index.html",
-      "sha256": "c22f81a244a688ad610eaf2d53138b8dfb71182702b7e88acd04e90b6384d318",
-      "size": 5020
+      "sha256": "005c239ad84d70ef9e9b9545476563b61f2b7178cccf2a85571edede942e5ef6",
+      "size": 5014
     },
     {
       "path": "id/compatibility/index.html",
-      "sha256": "22653b98d0c040d0446577c7cf2f74b0a2555ff7c59e058016faf1fec30bc046",
-      "size": 37585
+      "sha256": "4b2900eeb02c65a8c73cdda52d3f40e4fef5d4c5e07f50bdcdab946d2c7d8b2e",
+      "size": 37579
     },
     {
       "path": "id/credits/index.html",
-      "sha256": "56d9b3eb93609d7fa62a8332d4a7e06f40326fb308fcb7849ee9df8961e6c8b5",
-      "size": 4068
+      "sha256": "61a935340b93a459c0f601af92344dd031ca5d5a5909727e32c7f89176e0ac17",
+      "size": 4062
     },
     {
       "path": "id/diagnostics/index.html",
-      "sha256": "286e6b9dc11db77e8e715e87eef519e5c004c0e38d86266e2226333cf0857ce2",
-      "size": 3223
+      "sha256": "fb9bf06ede9bf8768e47f03141d58544c754d5dee91e9c5cb4380ec87a2bf086",
+      "size": 3217
     },
     {
       "path": "id/help/index.html",
-      "sha256": "caefc938d35346effc1277fedd7f4394bb5a51aec54519ab90657f472b9ab3ce",
-      "size": 3283
+      "sha256": "72f66bc126920fc75c1a9c7592046cd929d38855419c46d1ca661488b5c028b2",
+      "size": 3277
     },
     {
       "path": "id/index.html",
-      "sha256": "54befd4c689b8c13b3f17bde84164cf265b6108982f042bb2a073595ef9e288b",
-      "size": 5149
+      "sha256": "7fec96f170a16c47ebed039c28ab73a901355047aaddf419f631fdaa899e524e",
+      "size": 5143
     },
     {
       "path": "id/lab/index.html",
-      "sha256": "07510608e68edda1b4d126b3b933229f0b9506c86ec382da1738834e606398b5",
-      "size": 4242
+      "sha256": "18accb3437806eb8900ec3c7ff6476b15419e667f6b9bd6dc4ff1cf1192e0531",
+      "size": 4236
     },
     {
       "path": "id/launch/index.html",
-      "sha256": "b6fff3e5b13f0cff9253b17cd4c3b1a298ddbf9b8997c31599e827a012e2a982",
-      "size": 4166
+      "sha256": "7cb44007073b507776caadb95b90465439916d120881da1a42dd9dfa8632df54",
+      "size": 4160
     },
     {
       "path": "id/privacy/index.html",
-      "sha256": "58842adbb9ce5db005a8416570ea03887efbf21134e3a9a5f82fa5da469a944e",
-      "size": 2997
+      "sha256": "600f099938fe38e1cc0a15f7b8f3201efc6b5d65f2c9ac4734fee29625c4411e",
+      "size": 2991
     },
     {
       "path": "id/ps3/index.html",
-      "sha256": "6fe9fc69234961403ca8ea8a3f124521f25db2e74708f48814aa3ca809a52c11",
-      "size": 5715
+      "sha256": "120b1fc12c4d52596b754ce5926312224296d28cd7cfa553fbaf8325c3f4ff81",
+      "size": 5709
     },
     {
       "path": "id/ps4/index.html",
-      "sha256": "80a073616568d3a49ab82e379f30b506b4cb69285e61bf700f0302c2b9b85f54",
-      "size": 6927
+      "sha256": "b8e4297e258728336c611e7c67c3035529a956dd8c19db3226488b6f913d1f29",
+      "size": 6921
     },
     {
       "path": "id/ps5/index.html",
-      "sha256": "02b295cf7acfed69e952bbaaa46f45edf71c4927de1c5ebdbf7b7fbb6fd5ecb2",
-      "size": 8863
+      "sha256": "a2d5b8c3686fa91f356b129b36dd808ac4e83613de389dfd740976ca82b2126f",
+      "size": 8857
     },
     {
       "path": "id/recovery/index.html",
-      "sha256": "12f5f560d3e32f28f16be249936275d2275a2cecf2a89df5fad0343354f8fe44",
-      "size": 2959
+      "sha256": "e4c90a3ff609835e6a81244bd88001c8f1487a57a11991518669ecd78728b16c",
+      "size": 2953
     },
     {
       "path": "id/settings/index.html",
-      "sha256": "9070d3f15ca0140c97fc3b64addd25e029ebf630d3ddf280c63fbd6ab50c471d",
-      "size": 3322
+      "sha256": "076d151c3b5c09f09bd52c96096a5bacb8df65a6f5c90ce37b0c43d2afa95471",
+      "size": 3316
     },
     {
       "path": "id/updates/index.html",
-      "sha256": "5ff39417815e844dd67a3be3879d2204a2cdf540ac04f510d7978145cce73a0a",
-      "size": 2979
+      "sha256": "cf0cfefd9334a55e65e755bf3bd4c5e1cfc9620972fb0dd474c06ad57fe59552",
+      "size": 2961
     },
     {
       "path": "index.html",
-      "sha256": "1b2f641930b37ac20f833d970172b38134ed7b288adf8c10af1e05c119fa735d",
-      "size": 5028
+      "sha256": "19d61a48ef1eefd364ca40a5c580c270c898df854500f20cf81ae4408c956eb2",
+      "size": 5022
     },
     {
       "path": "lab/index.html",
-      "sha256": "0bb5a0a5db7ce03e94067ee42360ad935e855e4df811b9ca07a496e4d8ed7619",
-      "size": 4065
+      "sha256": "795e348ddcd2555978edfd1720ed0ca123f8abb0118333da25757ddb253884c3",
+      "size": 4059
     },
     {
       "path": "launch/index.html",
-      "sha256": "39d22853c1718268665654232359e92f8cb6d33e481951155de075e82d3256fe",
-      "size": 3996
+      "sha256": "dd2f3307ff0f761b8988d5c3e87b91f3179773a9c206406d08e246d4dc517c55",
+      "size": 3990
     },
     {
       "path": "privacy/index.html",
-      "sha256": "0114c0ced4d2fd7c7f38249780b1468b257e00bbb13b6d22fbb12ce7dff0ca97",
-      "size": 2866
+      "sha256": "123221e83e9d06b53a3ec36576df870c9d9349b1cb9d67444fb32e8d9bc84826",
+      "size": 2860
     },
     {
       "path": "ps3/index.html",
-      "sha256": "16630be9cbff23aebfd11408cca03bdcb98b794510cfb584cf53642d82d46703",
-      "size": 5577
+      "sha256": "ba7e410431569cf6127bce4b4ae6ec8be283c25455ca1f2de719529196989338",
+      "size": 5571
     },
     {
       "path": "ps4/index.html",
-      "sha256": "83a79ff8a9a296b600913b5317b83f20c8b3590a4c7e888d9ceaba5c3a793b0f",
-      "size": 6806
+      "sha256": "4193fcf57a75c490d8f255e43d4f7cccb9118de128ae48801bec340ced656e19",
+      "size": 6800
     },
     {
       "path": "ps5/index.html",
-      "sha256": "7b119104aab29ecfba8382b3a1c6bb6b821ab2a6dd8752d4ba80bf06b7e13cf7",
-      "size": 8690
+      "sha256": "fcb0662c7716f8121296fbca4e82b56145dda4d945dcc2f0f7080bb50965f72f",
+      "size": 8684
     },
     {
       "path": "recovery/index.html",
-      "sha256": "3d5f6855e05a6e3c03526243e81ce1e67bf884c72b35a601eecfd036991b39cd",
-      "size": 2804
+      "sha256": "4cedad15307232d91944459aaeb43175a053c0778ae78f8d1f211e451de86483",
+      "size": 2798
     },
     {
       "path": "settings/index.html",
-      "sha256": "0b34c63ab5297dcc4fc601430c0d84f41e2e53f3492bffea753d640702c8205e",
-      "size": 3179
+      "sha256": "f06206996657046be7f88c81d8fed95e5fc04a48bb72fcb9a2112266233874c4",
+      "size": 3173
     },
     {
       "path": "updates/index.html",
-      "sha256": "ddf24f222b81a3f840a5701286958b276bab90df5de582257edbb39ab231d54f",
-      "size": 2837
+      "sha256": "d5bea9436acc47fc288e4252b2a5bc8b832aed7b45857bdfa62bd7c36df4f065",
+      "size": 2819
     }
   ]
 }
