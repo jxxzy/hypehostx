@@ -2,7 +2,7 @@
 
 **Unlock Beyond Limits.** Version 1.0.0. Developer: **MR.4NONY**. Publisher: **NEXORAID**.
 
-Static, bilingual PlayStation homebrew portal with local upstream host components for PS3, PS4 and PS5. HYPEHEN 3/4/5 are interface brands; PS3HEN, GoldHEN and etaHEN retain their identities. Following the owner's latest explicit instruction, upstream executable components are included separately under `vendor/`; they are not newly developed HEN engines. Native installation and activation have **not** been tested on hardware.
+Static, bilingual Universal Console Host portal with local upstream host components for PS3, PS4 and PS5, plus a read-only registry for additional console families. HYPEHEN 3/4/5 are interface brands; PS3HEN, GoldHEN and etaHEN retain their identities. Following the owner's latest explicit instruction, upstream executable components are included separately under `vendor/`; they are not newly developed HEN engines. Native installation and activation have **not** been tested on hardware.
 
 ## Run locally
 
@@ -21,6 +21,7 @@ Open `http://127.0.0.1:8080/` or `/id/`. There is no production build step, npm 
 - PS5 UMTX2 with 29 exact offsets (1.00–5.50), etaHEN 2.4B pairing and separate 2.5B option. Relapse adds 33 exact host offsets (7.00–13.60) and an ELF loader; its etaHEN payload must be sent separately with the provided upstream sender. Host coverage is not payload compatibility.
 - 121 evidence records across the three platforms. Four PS5 source-only entries (6.00, 6.02, 6.50, 9.05) deliberately have no local launch route because neither bundled host supplies a matching offset.
 - Exact firmware reference checker, manual input, user-agent hints (never hardware proof).
+- Universal platform registry at `/platforms/` and `/id/platforms/`. PlayStation routes currently contain the implemented host modules; Xbox, Nintendo, handheld and legacy entries are explicitly labelled research/unavailable until a module and evidence exist.
 - Original local SVG branding, PS3/PS4/PS5 wordmarks, restrained radar and navigation motion.
 - Crimson and Terminal Green themes, reduced motion, automatic lightweight console mode, larger text, remembered firmware.
 - English/Indonesian pages, keyboard directional navigation and large focus targets.

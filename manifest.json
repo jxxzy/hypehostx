@@ -1,5 +1,5 @@
 {
-  "revision": "c564c2722b3ab091",
+  "revision": "4bc0a315910d361c",
   "assets": [
     {
       "path": "404.html",
@@ -8,33 +8,33 @@
     },
     {
       "path": "about/index.html",
-      "sha256": "a1fac6019f296693c2e43f0206d482668a99cfcc9d6a3843620d0594163906aa",
-      "size": 2737
+      "sha256": "900963976b82c5a9d537ca52ef1216e30287ddb642765afcbf93feb57e48c362",
+      "size": 2736
     },
     {
       "path": "assets/app.js",
-      "sha256": "4d9fd8d053177a71ca54791c123c6eceef9fa0f0d26da8336ab10b7dd3e061e7",
-      "size": 10862
+      "sha256": "ef38e3be51079542433af61300186416ce403f4fb9adf3cac4c90c75e058b6d9",
+      "size": 10843
     },
     {
       "path": "assets/brand.svg",
-      "sha256": "7bde7c128ba5191bc87312f9d196dd2a794840ae728ec2dc8a1f180f3e966178",
-      "size": 310
+      "sha256": "0d0907aaa4a23404486c6ffff152e4620c85afb4cfb57ca2683826744906e60d",
+      "size": 309
     },
     {
       "path": "assets/cyber.css",
-      "sha256": "a5cb6cbe6e489e5d1ba504e6d596b1628428d11a8f39c6634495e231959df5d9",
-      "size": 7343
+      "sha256": "f6bda6fce6017bbf52f2926b92742e0703bb614af4b877732b217458fbb9053d",
+      "size": 7261
     },
     {
       "path": "assets/data.js",
-      "sha256": "06d1db8ee3d5a355ccb7dd066966ee1f4d062f6ffa4d9bb986c1264db071fcc9",
-      "size": 53808
+      "sha256": "b25ed3cb95eadfdabc563e25e44cdaace58f1d27a789532cf708baec06104c26",
+      "size": 53807
     },
     {
       "path": "assets/modules.js",
-      "sha256": "b836886210bcfe53b4d7819373fb84876492424709e5bc2f712e319918ee689e",
-      "size": 4217
+      "sha256": "eeba21d03f05ce8fceab8319b74a37038f5c628c7be635837b553cece7cb14ad",
+      "size": 4163
     },
     {
       "path": "assets/og.png",
@@ -48,8 +48,8 @@
     },
     {
       "path": "assets/ps3.svg",
-      "sha256": "ee199f50c4fb430bc395ccdad0d28eff4f9d3b3c1cb4e7ed91846743cede72ef",
-      "size": 1980
+      "sha256": "8a8a01f417d717efa2a9742da43b97655a3ffc8c1e163cdbe53d04fe8c93b352",
+      "size": 1945
     },
     {
       "path": "assets/ps4-logo.png",
@@ -58,8 +58,8 @@
     },
     {
       "path": "assets/ps4.svg",
-      "sha256": "331f45692ba6d2e3a800246f70a95ec1700a4842731aaacb7d1b49398971e291",
-      "size": 1744
+      "sha256": "03069aa68356005e096352a520fbc0e9c0bd267264aa19d9e283500cab451a4c",
+      "size": 1712
     },
     {
       "path": "assets/ps5-logo.png",
@@ -68,188 +68,198 @@
     },
     {
       "path": "assets/ps5.svg",
-      "sha256": "0388302da94cd7a20927c9f86dd8de27e5991371bd3319ad75a47890ee87abc5",
-      "size": 1935
+      "sha256": "705ae92394203237f685770e23418ac62e13398bdc4c32c61120aef4dec51888",
+      "size": 1901
     },
     {
       "path": "assets/style.css",
-      "sha256": "40058a59bd76d7706ca4134a41ee935b10a8145e559f516205a757f4860fcb8b",
-      "size": 12423
+      "sha256": "cbbb25c711e8f0f18872cf7bd9c6fba615ec49e8918d03af0c8149e6e58ea2ea",
+      "size": 12417
     },
     {
       "path": "cache/index.html",
-      "sha256": "509c3c20dc1b685b142ba80b758efeb6e11c6b5825128ff67a12f082d300efc2",
-      "size": 3354
+      "sha256": "b90b4c6bba100d0d04627c18b849b0a90bc788aaffad41d7d7d9113fe2232178",
+      "size": 3353
     },
     {
       "path": "catalog/index.html",
-      "sha256": "6a9732b005fc881f422fbc1a7dc7541fce1e623739d95d81c9e50b1668510bda",
-      "size": 4868
+      "sha256": "e97b238589aa0f6edba1c75d520aaa0d1abfdc2e1acdcc922980054ca52b92e7",
+      "size": 4867
     },
     {
       "path": "compatibility/firmware.json",
-      "sha256": "23ea35b9037badff77feeb5bf4f54155aac36a9e5e8590407b7265f05dd9f211",
-      "size": 71093
+      "sha256": "430384c6354319a331b76ad85046be676c56fb4c158c3c705722c6af6710fce1",
+      "size": 69109
     },
     {
       "path": "compatibility/index.html",
-      "sha256": "97bc77305ec524551470c9fd3c4910637e0a09f293c7f7def7c192ae6470bb4f",
-      "size": 37575
+      "sha256": "8e632893d51c8fdb38e88d1663f9079452fbf309fe820ca083c84a11af6dc66d",
+      "size": 37574
     },
     {
       "path": "credits/index.html",
-      "sha256": "6aa7fc2e80a44bf54de77a3052241beffd6dbb4f6915108e9e44d5683006aa9c",
-      "size": 3920
+      "sha256": "6dc02303e26a65d1d83cd2f3d3c5b4a3c79c7c7d47f03bedbe60a454729f4df5",
+      "size": 3919
     },
     {
       "path": "diagnostics/index.html",
-      "sha256": "d7dd2601904e22b15710b76adb0db6232fe3628554a1d136d34a186775b578ae",
-      "size": 3051
+      "sha256": "71a92e58801319d46c20447ef2c8346a7f3132df2392afa0de95177369ffa88d",
+      "size": 3050
     },
     {
       "path": "help/index.html",
-      "sha256": "ffeb5d569bb847306b2c58f76e88db2e0fd48a8c75550544c5d0420b1eb5e7f5",
-      "size": 3120
+      "sha256": "ab4f2ebbc32a60ce2d0e427c2360d62715f4bfd5929f2edc83e9db1c0eac3357",
+      "size": 3119
     },
     {
       "path": "id/404.html",
-      "sha256": "f777fbf943d60e8df19668655518166f65bdd6ea170d4b461162c9a05f56e8b5",
-      "size": 2422
+      "sha256": "287535f40cc95bfa8efc7350ed2f3176af991e3c4d6847868658dbcee622a593",
+      "size": 2421
     },
     {
       "path": "id/about/index.html",
-      "sha256": "7d152bee74a01a8470d90409b2cb375dfc284376a86a4c493da6b8b67e9be7e0",
-      "size": 2880
+      "sha256": "bdf461d027abc9f3847bafac3badf2160547ba92f753fe41d357fe003ca69783",
+      "size": 2879
     },
     {
       "path": "id/cache/index.html",
-      "sha256": "c3f9f7b1354b51290de798425be6c8a8151c6d85ff74424be573aae8121388a9",
-      "size": 3479
+      "sha256": "949b0e8ff939d158328c6022ef66856c87de8a79b4f8909fc47918afe6bde6b6",
+      "size": 3478
     },
     {
       "path": "id/catalog/index.html",
-      "sha256": "005c239ad84d70ef9e9b9545476563b61f2b7178cccf2a85571edede942e5ef6",
-      "size": 5014
+      "sha256": "3d6daf03fa40685d4d02f49a5f767337e91e120c5133bb28133bd0142909c343",
+      "size": 5013
     },
     {
       "path": "id/compatibility/index.html",
-      "sha256": "4b2900eeb02c65a8c73cdda52d3f40e4fef5d4c5e07f50bdcdab946d2c7d8b2e",
-      "size": 37579
+      "sha256": "97ff0e44c595355a6509e7c2bb675acfd63368dcb7c48b3547c76cb42b92d1dc",
+      "size": 37578
     },
     {
       "path": "id/credits/index.html",
-      "sha256": "61a935340b93a459c0f601af92344dd031ca5d5a5909727e32c7f89176e0ac17",
-      "size": 4062
+      "sha256": "e96a070fbacbc3a26e6db531ad400d6566c37fe46912c6460f3e0f22564859bf",
+      "size": 4061
     },
     {
       "path": "id/diagnostics/index.html",
-      "sha256": "fb9bf06ede9bf8768e47f03141d58544c754d5dee91e9c5cb4380ec87a2bf086",
-      "size": 3217
+      "sha256": "786765e2c215a41a6f002e99419296398447dbeec51191edb34ec715530ae0ff",
+      "size": 3216
     },
     {
       "path": "id/help/index.html",
-      "sha256": "72f66bc126920fc75c1a9c7592046cd929d38855419c46d1ca661488b5c028b2",
-      "size": 3277
+      "sha256": "e47e93b10ffbfef80050e3a31d0a88fd2f0b3b320e48e56288c8626fbd6cde32",
+      "size": 3276
     },
     {
       "path": "id/index.html",
-      "sha256": "7fec96f170a16c47ebed039c28ab73a901355047aaddf419f631fdaa899e524e",
-      "size": 5143
+      "sha256": "5241768ab08d76aa1b791b17caa888b70dd6347bb9856d056b88e58822f676d2",
+      "size": 5180
     },
     {
       "path": "id/lab/index.html",
-      "sha256": "18accb3437806eb8900ec3c7ff6476b15419e667f6b9bd6dc4ff1cf1192e0531",
-      "size": 4236
+      "sha256": "50808bda2a61402c90f08345bb26e0680a19e047458dbc800ee3c20544e1cfc3",
+      "size": 4235
     },
     {
       "path": "id/launch/index.html",
-      "sha256": "7cb44007073b507776caadb95b90465439916d120881da1a42dd9dfa8632df54",
-      "size": 4160
+      "sha256": "2ead18806282111814e65c45f9d35209866cd333b5edfde9449684428c524cd2",
+      "size": 4159
+    },
+    {
+      "path": "id/platforms/index.html",
+      "sha256": "b38dd654c4f61f5536057116b703878bda71a0ef8132fdbdccdd973bbf8da625",
+      "size": 5276
     },
     {
       "path": "id/privacy/index.html",
-      "sha256": "600f099938fe38e1cc0a15f7b8f3201efc6b5d65f2c9ac4734fee29625c4411e",
-      "size": 2991
+      "sha256": "6c219c5ea0d227762d88f9f86283e72c5c82476e54e040ef25345e2b42dc0751",
+      "size": 2990
     },
     {
       "path": "id/ps3/index.html",
-      "sha256": "120b1fc12c4d52596b754ce5926312224296d28cd7cfa553fbaf8325c3f4ff81",
-      "size": 5709
+      "sha256": "81ba40bac6d6bacd3687fb1c1edd1355e7950d03678fa723d19232b66b0a3a34",
+      "size": 5708
     },
     {
       "path": "id/ps4/index.html",
-      "sha256": "b8e4297e258728336c611e7c67c3035529a956dd8c19db3226488b6f913d1f29",
-      "size": 6921
+      "sha256": "8190535981fe475c65602c9d5251590744aef92d0489b348a9efa25ec3f35b7f",
+      "size": 6920
     },
     {
       "path": "id/ps5/index.html",
-      "sha256": "a2d5b8c3686fa91f356b129b36dd808ac4e83613de389dfd740976ca82b2126f",
-      "size": 8857
+      "sha256": "4ce68d8d78e9d65d1682e6c411a6d261c53948ba32d75284c0c9ff279602c465",
+      "size": 8856
     },
     {
       "path": "id/recovery/index.html",
-      "sha256": "e4c90a3ff609835e6a81244bd88001c8f1487a57a11991518669ecd78728b16c",
-      "size": 2953
+      "sha256": "f81c75b62fac810bc31ce09883a5d835ad9c61d6a997940456807d0ba70ba725",
+      "size": 2952
     },
     {
       "path": "id/settings/index.html",
-      "sha256": "076d151c3b5c09f09bd52c96096a5bacb8df65a6f5c90ce37b0c43d2afa95471",
-      "size": 3316
+      "sha256": "6b71bebe8eaa9025dae61160154d3e84f4b17aa9e72e26d6e0d4daa13c00bfca",
+      "size": 3315
     },
     {
       "path": "id/updates/index.html",
-      "sha256": "cf0cfefd9334a55e65e755bf3bd4c5e1cfc9620972fb0dd474c06ad57fe59552",
-      "size": 2961
+      "sha256": "3299be3a83ec411697eebf1b0fdee8b7deb4239253ed422194a712d153155021",
+      "size": 2960
     },
     {
       "path": "index.html",
-      "sha256": "19d61a48ef1eefd364ca40a5c580c270c898df854500f20cf81ae4408c956eb2",
-      "size": 5022
+      "sha256": "a0d6edf8d280bc1d3264086594ef042a654d39d8ed0213793a886b1e64d2db13",
+      "size": 5057
     },
     {
       "path": "lab/index.html",
-      "sha256": "795e348ddcd2555978edfd1720ed0ca123f8abb0118333da25757ddb253884c3",
-      "size": 4059
+      "sha256": "ab7f05364d5157010afac78424de497d498cb3ccfb508af999991f9e11fa10f9",
+      "size": 4058
     },
     {
       "path": "launch/index.html",
-      "sha256": "dd2f3307ff0f761b8988d5c3e87b91f3179773a9c206406d08e246d4dc517c55",
-      "size": 3990
+      "sha256": "73f635dcd89b1daea4cc09460c728eccfa6cb833b07ea7fdba20bbcaf756af60",
+      "size": 3989
+    },
+    {
+      "path": "platforms/index.html",
+      "sha256": "1600baf4bdc960ebdfcc154e1097d86ffcc473f4bedc02b2b19119b09f473df9",
+      "size": 5188
     },
     {
       "path": "privacy/index.html",
-      "sha256": "123221e83e9d06b53a3ec36576df870c9d9349b1cb9d67444fb32e8d9bc84826",
-      "size": 2860
+      "sha256": "4b5e215fd90bcbdcefb20b6d21b72e32dbc8688074a5bc91d57971d9fddfec07",
+      "size": 2859
     },
     {
       "path": "ps3/index.html",
-      "sha256": "ba7e410431569cf6127bce4b4ae6ec8be283c25455ca1f2de719529196989338",
-      "size": 5571
+      "sha256": "49b7e71dfe39ebb2e2c6901ad0907fb2254b96f619ad29d4f1d2ce440e432edb",
+      "size": 5570
     },
     {
       "path": "ps4/index.html",
-      "sha256": "4193fcf57a75c490d8f255e43d4f7cccb9118de128ae48801bec340ced656e19",
-      "size": 6800
+      "sha256": "a1297d2442f4e3a398ac199e2b598174ff30e49cd324abda77ce9636a3258b37",
+      "size": 6799
     },
     {
       "path": "ps5/index.html",
-      "sha256": "fcb0662c7716f8121296fbca4e82b56145dda4d945dcc2f0f7080bb50965f72f",
-      "size": 8684
+      "sha256": "736c85157c4137179c60fccf5615fc3209b0df2064e275a4d76864dc8151d023",
+      "size": 8683
     },
     {
       "path": "recovery/index.html",
-      "sha256": "4cedad15307232d91944459aaeb43175a053c0778ae78f8d1f211e451de86483",
-      "size": 2798
+      "sha256": "32c8ab5586b9035d1534d7e8d371af23050aa3db6ac7ee7de0ce3ac40b894d7e",
+      "size": 2797
     },
     {
       "path": "settings/index.html",
-      "sha256": "f06206996657046be7f88c81d8fed95e5fc04a48bb72fcb9a2112266233874c4",
-      "size": 3173
+      "sha256": "7242c32e8e024f18c1fdc166c13d36e1b5c4bb004baf78b10c9392ac04bb746f",
+      "size": 3172
     },
     {
       "path": "updates/index.html",
-      "sha256": "d5bea9436acc47fc288e4252b2a5bc8b832aed7b45857bdfa62bd7c36df4f065",
-      "size": 2819
+      "sha256": "50d6f73445c1b9902df043ae1ac450fd1fb0c8d672f60e5c7cb5514b6157bf30",
+      "size": 2818
     }
   ]
 }
