@@ -21,6 +21,7 @@ Open `http://127.0.0.1:8080/` or `/id/`. There is no production build step, npm 
 - PS5 UMTX2 with 29 exact offsets (1.00–5.50), etaHEN 2.4B pairing and separate 2.5B option. Relapse adds 33 exact host offsets (7.00–13.60) and an ELF loader; its etaHEN payload must be sent separately with the provided upstream sender. Host coverage is not payload compatibility.
 - 121 evidence records across the three platforms. Four PS5 source-only entries (6.00, 6.02, 6.50, 9.05) deliberately have no local launch route because neither bundled host supplies a matching offset.
 - Exact firmware reference checker, manual input, user-agent hints (never hardware proof).
+- WebKit Center at `/webkit/` and `/id/webkit/`, separating available local host routes from source-only, unverified and registry-only platform records. PS4 14.05 is explicitly not marked supported because this release has no verified bundled WebKit route for it.
 - Universal platform registry at `/platforms/` and `/id/platforms/`. PlayStation routes currently contain the implemented host modules; Xbox, Nintendo, handheld and legacy entries are explicitly labelled research/unavailable until a module and evidence exist.
 - Original local SVG branding, PS3/PS4/PS5 wordmarks, restrained radar and navigation motion.
 - Crimson and Terminal Green themes, reduced motion, automatic lightweight console mode, larger text, remembered firmware.
